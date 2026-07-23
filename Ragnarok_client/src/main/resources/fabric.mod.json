@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "ragnarok_client",
+  "version": "${version}",
+  "name": "Ragnarok_client",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/ragnarok_client/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.PrinIng.ragnarok_client.client.Ragnarok_clientDataGenerator"
+    ],
+    "client": [
+      "org.PrinIng.ragnarok_client.client.Ragnarok_clientClient"
+    ],
+    "main": [
+      "org.PrinIng.ragnarok_client.Ragnarok_client"
+    ]
+  },
+  "mixins": [
+    "ragnarok_client.mixins.json",
+    {
+      "config": "ragnarok_client.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-language-kotlin": ">=${kotlin_loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

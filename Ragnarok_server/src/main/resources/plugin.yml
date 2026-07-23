@@ -1,0 +1,4 @@
+name: Ragnarok_server
+version: '0.3.0'
+main: org.PrinIng.ragnarok_server.Ragnarok_server
+api-version: '26.1.2'
